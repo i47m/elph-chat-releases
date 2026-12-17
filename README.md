@@ -9,15 +9,15 @@ Visit https://i47m.github.io/elph-chat-releases/ for downloads and an overview o
 
 ## Download
 
-Latest version: **2.0.1**
+Latest version: **2.0.2**
 
 | Platform | Download |
 | --- | --- |
-| Windows 10/11 (64-bit) | [ElphChat_2.0.1_x64-setup.exe](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat_2.0.1_x64-setup.exe) |
-| Linux (Zorin OS, Ubuntu 22.04+) | [ElphChat-Install-linux.run](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat-Install-linux.run) |
-| Linux (portable) | [ElphChat_2.0.1_amd64.AppImage](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat_2.0.1_amd64.AppImage) |
-| Linux (package) | [ElphChat_2.0.1_amd64.deb](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat_2.0.1_amd64.deb) |
-| Android 8+ | [ElphChat_2.0.1_android-arm64.apk](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat_2.0.1_android-arm64.apk) |
+| Windows 10/11 (64-bit) | [ElphChat_2.0.2_x64-setup.exe](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.2/ElphChat_2.0.2_x64-setup.exe) |
+| Linux (Zorin OS, Ubuntu 22.04+) | [ElphChat-Install-linux.run](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.2/ElphChat-Install-linux.run) |
+| Linux (portable) | [ElphChat_2.0.2_amd64.AppImage](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.2/ElphChat_2.0.2_amd64.AppImage) |
+| Linux (package) | [ElphChat_2.0.2_amd64.deb](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.2/ElphChat_2.0.2_amd64.deb) |
+| Android 8+ | [ElphChat_2.0.2_android-arm64.apk](https://github.com/i47m/elph-chat-releases/releases/download/v2.0.2/ElphChat_2.0.2_android-arm64.apk) |
 
 ## Features
 

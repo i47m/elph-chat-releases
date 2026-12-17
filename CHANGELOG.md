@@ -2,6 +2,16 @@
 
 All notable changes to Elph Chat are documented in this file.
 
+## [2.0.2] - 2026-12-17
+
+### What's fixed
+
+- Google sign-in now works correctly for new Google accounts.
+- Error messages during sign-in are clearer and more helpful.
+- The sign-in screen is better balanced on wide displays.
+
+Your messages, files, and settings stay in place when you update.
+
 ## [2.0.1] - 2026-12-17
 
 ### What's new

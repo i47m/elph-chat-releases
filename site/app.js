@@ -1,6 +1,6 @@
 (() => {
   const repository = "i47m/elph-chat-releases";
-  const releasePage = `https://github.com/${repository}/releases/tag/v2.0.1`;
+  const releasePage = `https://github.com/${repository}/releases/tag/v2.0.2`;
   const status = document.getElementById("download-status");
 
   function wirePreview() {

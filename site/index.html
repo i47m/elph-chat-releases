@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Elph Chat — Private messaging for every device</title>
+  <meta name="description" content="Elph Chat keeps your conversations private on Windows, Linux, and Android. Encrypted notes, on-device speech recognition, and signed automatic updates.">
+  <meta name="theme-color" content="#0c0e18">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Elph Chat home">
+      <span class="brand-mark" aria-hidden="true">E</span>
+      <span>Elph Chat</span>
+    </a>
+    <nav aria-label="Primary">
+      <a href="#features">Features</a>
+      <a href="#security">Security</a>
+      <a href="#download">Download</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Private messaging, built for your devices</p>
+        <h1>Your conversations stay yours.</h1>
+        <p class="lede">Elph Chat connects Windows, Linux, and Android with direct local delivery, encrypted notes, and automatic updates. No account setup is required to start a conversation on your network.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#download">Download Elph Chat</a>
+          <a class="button secondary" href="https://github.com/i47m/elph-chat-releases/releases/latest">View release notes</a>
+        </div>
+      </div>
+      <div class="device-frame" role="region" aria-label="Interactive Elph Chat preview">
+        <div class="device-bar"><span></span><span></span><span></span><strong>Elph Chat</strong></div>
+        <div class="preview-tabs" role="tablist" aria-label="Preview sections">
+          <button class="preview-tab active" type="button" role="tab" aria-selected="true" data-preview="chat">Chat</button>
+          <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview="notes">Notes</button>
+          <button class="preview-tab" type="button" role="tab" aria-selected="false" data-preview="call">Call</button>
+        </div>
+        <div class="device-body">
+          <div class="preview-pane" data-pane="chat" role="tabpanel">
+            <div class="chat-preview">
+              <p class="bubble muted">Good evening. The design review starts at nine.</p>
+              <p class="bubble">The notes are ready. I will send the signed build after the review.</p>
+              <p class="bubble muted">Perfect. Please keep the transcript on device.</p>
+            </div>
+          </div>
+          <div class="preview-pane" data-pane="notes" role="tabpanel" hidden>
+            <div class="preview-panel">
+              <span class="preview-chip">Private note</span>
+              <p>Project ideas for next week. Recorded on this device.</p>
+              <span class="preview-meta">Ready to sync only when you choose.</span>
+            </div>
+          </div>
+          <div class="preview-pane" data-pane="call" role="tabpanel" hidden>
+            <div class="preview-panel preview-call">
+              <div class="preview-avatar" aria-hidden="true">S</div>
+              <p>Call connected on your local network</p>
+              <span class="preview-meta">Clear voice. Private by default.</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="features" class="section">
+      <p class="eyebrow">What it does</p>
+      <h2>Everything you need. Nothing that gets in your way.</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Talks on your network first</h3>
+          <p>When two devices share a network, messages and files travel directly between them. The app chooses the fastest available path without asking you to manage addresses.</p>
+        </article>
+        <article class="card">
+          <h3>Encrypted notes with speech input</h3>
+          <p>Write a note or record it. On-device transcription turns speech into text, and device verification protects notes when you open, lock, or send them.</p>
+        </article>
+        <article class="card">
+          <h3>Updates without the busywork</h3>
+          <p>Open the update panel from the title bar. Elph Chat checks the update, shows progress, and restarts on its own on Windows and Linux.</p>
+        </article>
+        <article class="card">
+          <h3>One-click Linux setup</h3>
+          <p>A single installer sets up Elph Chat on Zorin OS and Ubuntu with a desktop shortcut. Three simple steps are shown below.</p>
+        </article>
+        <article class="card">
+          <h3>Images, files, and voice notes</h3>
+          <p>Share photos, documents, and voice messages in one thread. Edit an image before sending it, or crop and mark up images you receive.</p>
+        </article>
+        <article class="card">
+          <h3>Private by design</h3>
+          <p>Your messages and media are stored on your device. Cloud sync is optional, encrypted, and controlled from each account.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="security" class="section split">
+      <div>
+        <p class="eyebrow">Security</p>
+        <h2>Built to protect the work you do every day.</h2>
+      </div>
+      <ul class="check-list">
+        <li>Signed and verified releases for Windows, Linux, and Android.</li>
+        <li>PIN lock, Windows Hello, Android biometrics, and Linux system sign-in.</li>
+        <li>Encrypted notes on your device and optional encrypted cloud sync.</li>
+        <li>Each app update is checked before it installs.</li>
+        <li>Security reports are handled privately. Please do not post security issues in public.</li>
+      </ul>
+    </section>
+
+    <section id="download" class="section download">
+      <p class="eyebrow">Download</p>
+      <h2>Choose your platform.</h2>
+      <p class="section-note">Every button points to the latest signed release. Current version: v2.0.1. File names load automatically from GitHub.</p>
+      <div class="download-grid">
+        <article class="download-card">
+          <h3>Windows</h3>
+          <p>Windows 10 and 11, 64-bit.</p>
+          <a class="button primary" data-download="win" href="https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat_2.0.1_x64-setup.exe">Download for Windows</a>
+          <span class="file-name" data-file="win">ElphChat_2.0.1_x64-setup.exe</span>
+        </article>
+        <article class="download-card">
+          <h3>Linux</h3>
+          <p>Zorin OS and Ubuntu 22.04 or newer.</p>
+          <a class="button primary" data-download="linux" href="https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat-Install-linux.run">One-click Linux installer</a>
+          <span class="file-name" data-file="linux">ElphChat-Install-linux.run</span>
+          <a class="text-link" data-download="appimage" href="https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat_2.0.1_amd64.AppImage">Portable AppImage</a>
+        </article>
+        <article class="download-card">
+          <h3>Android</h3>
+          <p>Android 8 or newer.</p>
+          <a class="button primary" data-download="android" href="https://github.com/i47m/elph-chat-releases/releases/download/v2.0.1/ElphChat_2.0.1_android-arm64.apk">Download APK</a>
+          <span class="file-name" data-file="android">ElphChat_2.0.1_android-arm64.apk</span>
+        </article>
+      </div>
+      <p class="error-note" id="download-status" role="status" aria-live="polite"></p>
+    </section>
+
+    <section id="guide" class="section guide">
+      <p class="eyebrow">Linux guide</p>
+      <h2>Three steps to install on Linux.</h2>
+      <ol class="steps">
+        <li><strong>Download</strong> <code>ElphChat-Install-linux.run</code> from the download section.</li>
+        <li><strong>Open</strong> the file from your Downloads folder and select Install.</li>
+        <li><strong>Launch</strong> Elph Chat from the desktop shortcut or the applications menu.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 Elph Chat. All rights reserved.</p>
+    <div>
+      <a href="https://github.com/i47m/elph-chat-releases/releases/latest">Releases</a>
+      <a href="https://github.com/i47m/elph-chat-releases">GitHub</a>
+    </div>
+  </footer>
+  <script src="app.js" defer></script>
+</body>
+</html>
